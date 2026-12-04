@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">キー確認</string>
+    <string name="service_name">キー確認（バックグラウンド記録）</string>
+    <string name="service_description">押された物理キーのコードを記録するだけのサービスです。キーの動作は止めません。記録はこの端末の中だけで、外部には送りません。</string>
+</resources>
